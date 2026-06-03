@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "customtheme" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "customblue" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "📊 Scratching Heads about Tails"
 title_separator          : "-"
 name                     : &name "Your Name"
@@ -23,10 +23,10 @@ repository               : "sophchl/sophchl.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile2.png"
   name             : "Sophia Gläser"
   pronouns         : # example: "she/her"  
-  bio              : "Curious statistician"
+  bio              : ""
   location         : "Interlaken, Switzerland"
   employer         : # "Red Brick University"
   uri              : # URL
