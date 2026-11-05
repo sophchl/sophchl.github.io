@@ -22,10 +22,13 @@ main:
 
   - title: "Teaching"
     url: /teaching/
+
+  - title: "Travelling"
+    url: /travelling/
     
   - title: "CV"
     url: /cv/
-    
+
   # - title: "CV"
   #   url: /cv-json/
     
