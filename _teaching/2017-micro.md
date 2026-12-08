@@ -1,5 +1,5 @@
 ---
-title: "Microeconomics tutorial"
+title: "Microeconomics Tutorial"
 collection: teaching
 type: "Undergraduate Tutorial"
 permalink: /teaching/2017-micro
