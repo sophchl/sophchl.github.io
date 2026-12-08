@@ -7,6 +7,11 @@ tags:
   - reading
 ---
 
+
+<div style="text-align: center;">
+  <img src="/images/blog-posts/research/books.png" width="500" />
+</div>
+
 ## Wie sollten wir in einer Welt voller Unsicherheiten denken? Neugierig, lernbereit, und ohne Hast.
 
 ### The Signal and the Noise – Nate Silver
