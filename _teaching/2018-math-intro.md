@@ -5,7 +5,7 @@ type: "Undergraduate Tutorial"
 permalink: /teaching/2018-math-into
 venue: "Zeppelin University"
 date: 2018-09-01
-location: "Friedrichshafen, Deutschland"
+location: "Friedrichshafen, Germany"
 ---
 
 Introduction to Mathematics for Students of the Social Sciences.

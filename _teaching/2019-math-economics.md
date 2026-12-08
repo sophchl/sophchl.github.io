@@ -5,7 +5,7 @@ type: "Undergraduate Tutorial"
 permalink: /teaching/2019-math-economics
 venue: "Zeppelin University"
 date: 2019-02-01
-location: "Friedrichshafen, Deutschland"
+location: "Friedrichshafen, Germany"
 ---
 
 Mathematics for third semester Economics undergraduate students.

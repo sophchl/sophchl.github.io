@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hey, I am Sophia, a Statistician/Data Scientist with a background in Mathematical Finance, curious about scrutinizing data to get a different perspective on real-world problems.
+Hey, I am Sophia, a Data Scientist with a background in Mathematical Finance, curious about scrutinizing data to get a different perspective on real-world problems.
 
 I started this blog when a broken foot forced me to take a break from the outdoors. It is intended as a platform for sharing some of my writing and data works from everyday topics such as climbing, exercise, co2-consumption, and others - hopefully. If you have any comments, feedback, ideas, or issues, please drop a message!
 
