@@ -243,7 +243,6 @@ And then of course there is the **difficulty of a route**.
     are not equivalent to the rope climbing grades (🤯).
 
 So, comparing rope climbing grades amongst each other can be quite hard (different rock, quality of protection etc), and comparing rope climbing and bouldering is even harder! So, let’s just keep in mind that if a climb is graded higher your best estimate should be to say it is harder, but it is really just - an estimate. [Jump back to the top](#what-is-in-the-database).
-
 _____
 
 ## Footnotes

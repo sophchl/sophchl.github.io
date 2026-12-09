@@ -62,7 +62,7 @@ Was ich mitgenommen habe: Ja, mit Statistik kann man viel falsch machen. Aber eb
 Statistiken können uns helfen, die Welt zu verstehen, aber auch manipulieren, wie wir sie wahrnehmen. Walter Krämer zeigt anhand zahlreicher Beispiele, wie Zahlen und Grafiken irreführend dargestellt werden können: verzerrte Achsen, geschickt gewählte Durchschnittswerte, nicht repräsentative Stichproben oder die Verwechslung von Korrelation und Kausalität. Wir haben das glaub alle schon mal gesehen:
 
 <div style="text-align: center;">
-  <img src="/images/blog-posts/research/kramer-schematisch.png" width="300" />
+  <img src="/images/blog-posts/research/kraemer-schematisch.png" width="300" />
 </div>
 
 Und wieder: Statistiken zu konsumieren fordert kritisches Hinterfragen. Man muss keine Mathematikerin sein, um viele dieser Tricks zu erkennen, sondern vor allem neugierig bleiben!
