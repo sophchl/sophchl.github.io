@@ -1,5 +1,5 @@
 ---
-title: 'Bücherregal: Lektüre dich inspiriert hat'
+title: 'Bücherregal: Statistik und was sie uns über die Welt sagt'
 date: 2026-12-08
 permalink: /posts/2025/11/favorite-reads/
 tags:
