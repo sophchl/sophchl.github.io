@@ -6,7 +6,7 @@ tags:
   - science
 ---
 
-Weder meine Bachelor, noch meine Masterarbeit war perfekt. Und der Prozess war ein Achterbahn. Aber ich habe sie fertig bekommen 😅 Hier sind die Erkenntnisse, die ich gerne früher gekannt hätte.
+Ich hatte richtig Freude an meiner Bachelor- und Masterarbeit. Aber der Prozess war eine Achterbahn. 😅 Hier sind die Erkenntnisse, die ich gerne früher gekannt hätte.
 
 1. **Eine klare Fragestellung ist dein Anker und Kompass.**
 Wer nicht weiss, wohin er will, kommt irgendwo an, aber selten dort, wo er sollte. Das bleibt deine Referenz: Was muss noch recherchiert werden? Was gehört in die Arbeit und was nicht?

@@ -7,9 +7,10 @@ tags:
   - reading
 ---
 
+Eine nicht ausschliessende und nicht erschöpfende Liste der Gedanken auf die ich immer wieder zurück komme.
 
 <div style="text-align: center;">
-  <img src="/images/blog-posts/research/books.png" width="500" />
+  <img src="/images/blog-posts/research/books.jpeg" width="500" />
 </div>
 
 ## Wie sollten wir in einer Welt voller Unsicherheiten denken? Neugierig, lernbereit, und ohne Hast.
@@ -18,9 +19,9 @@ tags:
 
 Wir leben in einer Welt voller Informationen. Mehr Daten bedeuten aber nicht automatisch bessere Prognosen. Im Gegenteil - Manchmal wird es schwieriger das Wichtige (Signal) vom Unwichtigen (Rauschen) zu unterscheiden. Das Problem liegt nicht nur in unseren Daten oder Modellen, sondern auch darin, wie wir denken.
 
-Wie kommunizieren wir Prognosen unter Unsicherheit? Das Buch unterscheidet in Igel und Füchse: Igel erklären die Welt durch wenige grosse Ideen und selbstsichere Vorhersagen. Füchse denken in Wahrscheinlichkeiten und berücksichtigen verschiedene Perspektiven. Letztere sind in der Regel die besseren Prognostiker, aber leider ist es einfacher, Igeln zu zu hören. Es klingt simpler.
+Wie kommunizieren wir Prognosen unter Unsicherheit? Silver unterscheidet in Igel und Füchse: Igel erklären die Welt durch wenige grosse Ideen und selbstsichere Vorhersagen. Füchse denken in Wahrscheinlichkeiten und berücksichtigen verschiedene Perspektiven. Füchse sind in der Regel die besseren Prognostiker, aber leider ist es einfacher, Igeln zu zu hören. Es klingt simpler was sie sagen.
 
-Und wie sollten wir mit Unsicherheiten umgehen? Wir sollten lernen, in Wahrscheinlichkeiten statt Gewissheiten denken und unsere Einschätzungen laufend an neue Erkenntnisse anpassen. Bayesian Thinking, nennt man das in der Statistik. Neue Informationen werden dabei nicht isoliert betrachtet, sondern im Verhältnis zu dem, was wir bereits glauben. Wenn die neue Evidenz die alte überwiegt, werden Überzeugungen angepasst. Bis neue Evidenz kommt.
+Und wie sollten wir schlussendlich mit Unsicherheiten umgehen? Wir sollten lernen, in Wahrscheinlichkeiten statt Gewissheiten denken und unsere Einschätzungen laufend an neue Erkenntnisse anpassen. Bayesian Thinking, nennt man das in der Statistik. Neue Informationen werden dabei nicht isoliert betrachtet, sondern im Verhältnis zu dem, was wir bereits glauben. Wenn die neue Evidenz die alte überwiegt, werden Überzeugungen angepasst. Bis neue Evidenz kommt.
 
 Also: Unsere Welt ist unsicher. Das ist kein Fehler, den wir beheben müssen. Wir sollten lernen, Unsicherheit zu kommunizieren, statt sie zu verschweigen. Und skeptisch werden, wenn jemand mit allzu grosser Sicherheit auftritt.
 
