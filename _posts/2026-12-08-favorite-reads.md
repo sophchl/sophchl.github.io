@@ -31,7 +31,7 @@ Also: Unsere Welt ist unsicher. Das ist kein Fehler, den wir beheben müssen. Wi
 
 Wie gut sind wir darin, die Zukunft vorherzusagen? Und noch wichtiger: Können wir darin besser werden?
 
-Tetlock und Gardner untersuchen, was Menschen auszeichnet, die besonders gute Prognosen zu machen. Ihre Erkenntnis geht in eine ähnliche Richtung wie Silver: Gute Prognostiker sind nicht unbedingt Experten oder aussergewöhnlich intelligent. Vielmehr sind sie neugierig, intellektuell bescheiden und bereit, ihre Meinung zu ändern. Sie zerlegen komplexe Fragen in kleinere Teilfragen, denken in Wahrscheinlichkeiten statt Gewissheiten und passen ihre Einschätzungen laufend an neue Informationen an. Und: Das ist eine Fähigkeit, die man trainieren kann. 
+Tetlock und Gardner untersuchen, was Menschen auszeichnet, die besonders gute Prognosen machen. Ihre Erkenntnis: Gute Prognostiker sind nicht unbedingt Experten oder aussergewöhnlich intelligent. Vielmehr sind sie neugierig, intellektuell bescheiden und bereit, ihre Meinung zu ändern. Sie zerlegen komplexe Fragen in kleinere Teilfragen, denken in Wahrscheinlichkeiten statt Gewissheiten und passen ihre Einschätzungen laufend an neue Informationen an. Da ist er wieder, Bayes. Und: Das ist eine Fähigkeit, die man trainieren kann. 
 
 Das heisst: Es ist nicht unbedingt ein Problem, falsch zu liegen. Problematisch ist eher, wenn man nicht daraus lernt.
 
@@ -51,9 +51,9 @@ Kahneman und Tversky beschreiben, dass das menschliche Denken auf zwei unterschi
 
 Wie können wir uns in einer Welt voller Statistiken, Grafiken und widersprüchlicher Aussagen ein möglichst realistisches Bild der Wirklichkeit machen? Tim Harford gibt eine Anleitung dazu, wie wir einen besseren Umgang mit Zahlen entwickeln und Informationen kritischer beurteilen können.
 
-Eine wichtige Idee: Skepsis sollte in beide Richtungen funktionieren. Wir sollten Informationen, die unsere Überzeugungen bestätigen, genauso kritisch betrachten wie solche, die ihnen widersprechen. Gleichzeitig bedeutet Skepsis nicht, grundsätzlich alles infrage zu stellen. Es geht darum, neugierig zu bleiben, die Evidenz zu prüfen und bereit zu sein, die eigene Meinung zu ändern.
+Eine wichtige Idee ist, dass Skepsis in beide Richtungen funktionieren sollte: Wir sollten Informationen, die unsere Überzeugungen bestätigen, genauso kritisch betrachten wie solche, die ihnen widersprechen. Gleichzeitig bedeutet Skepsis nicht, grundsätzlich alles infrage zu stellen. Es geht darum, neugierig zu bleiben, die Evidenz zu prüfen und bereit zu sein, die eigene Meinung zu ändern.
 
-Was ich mitgenommen habe: Ja, mit Statistik kann man viel falsch machen. Aber eben auch viel richtig.
+Was ich mitgenommen habe: Ja, mit Statistik kann man viel falsch machen. Aber auch viel richtig. Lass es uns lieber richtig machen.
 
 > So look throug the statistical telescope [...]. You will be amazed at how clearly you will be able to see.
 
@@ -62,7 +62,7 @@ Was ich mitgenommen habe: Ja, mit Statistik kann man viel falsch machen. Aber eb
 Statistiken können uns helfen, die Welt zu verstehen, aber auch manipulieren, wie wir sie wahrnehmen. Walter Krämer zeigt anhand zahlreicher Beispiele, wie Zahlen und Grafiken irreführend dargestellt werden können: verzerrte Achsen, geschickt gewählte Durchschnittswerte, nicht repräsentative Stichproben oder die Verwechslung von Korrelation und Kausalität. Wir haben das glaub alle schon mal gesehen:
 
 <div style="text-align: center;">
-  <img src="/images/blog-posts/research/kraemer-schematisch.png" width="300" />
+  <img src="/images/blog-posts/research/kraemer-schematisch.png" width="500" />
 </div>
 
 Und wieder: Statistiken zu konsumieren fordert kritisches Hinterfragen. Man muss keine Mathematikerin sein, um viele dieser Tricks zu erkennen, sondern vor allem neugierig bleiben!
@@ -75,7 +75,7 @@ Und wieder: Statistiken zu konsumieren fordert kritisches Hinterfragen. Man muss
 
 Wie gross ist das Risiko, dass wir a) aussterben oder b) ziemlich stark leiden? Toby Ord beschäftigt sich vor allem mit den existenziellen Risiken: Bedrohungen, die das Potenzial der Menschheit dauerhaft zerstören oder sogar zu ihrem Aussterben führen könnten. Dazu gehören Atomwaffen, künstlich erzeugte Pandemien, der Klimawandel und die Risiken fortgeschrittener künstlicher Intelligenz. Für jedes Risiko erklärt er Ursprung und gibt seine Abschätzung einer Eintrittswahrscheilichkeit.
 
-Aus der Langfristigkeit seiner Betrachtung ergibt sich ein etwas spannender Gedanke von Verantwortung: Unsere Entscheidungen heute könnten nicht nur die nächste Generation betreffen, sondern möglicherweise die gesamte Zukunft der Menschheit.
+Aus der Langfristigkeit seiner Betrachtung ergibt sich ein spannender Gedanke von Verantwortung: Unsere Entscheidungen heute könnten nicht nur die nächste Generation betreffen, sondern möglicherweise die gesamte Zukunft der Menschheit.
 
 > Ours is a world of flawed decision-makers, working with strikingly incomplete informaiton, directing technologies which threaten the entire future of the speciers.
 
@@ -83,13 +83,15 @@ Aus der Langfristigkeit seiner Betrachtung ergibt sich ein etwas spannender Geda
 
 Es ist schwierig, über Nachhaltigkeit zu sprechen, ohne dabei auf ein ziemlich düsteres Bild der Zukunft zu stossen. Nach Ord hatte ich erst mal zu schlucken. Hannah Ritchie betrachtet die grossen Umweltprobleme unserer Zeit anhand von Daten und fragt, wo wir tatsächlich stehen. Sie unterscheidet zwischen drei Arten von Problemen: Jenen, die sich verschärfen, solchen, bei denen bereits Fortschritte erzielt werden, und solchen, für die es Lösungen gibt, die aber noch nicht konsequent umgesetzt werden.
 
-Es geht keineswegs darum, zu behaupten, dass alles in Ordnung ist. Im Gegenteil: Wenn wir verstehen, wo wir Fortschritte machen, können wir besser erkennen, was funktioniert und wo noch Handlungsbedarf besteht. Diese Perspektive finde ich deutlich hilfreicher als blinden Optimismus oder lähmenden Pessimismus: Wir müssen die Probleme verstehen, aber auch die Lösungen.
+Es geht keineswegs darum, zu behaupten, dass alles in Ordnung ist. Im Gegenteil: Wenn wir verstehen, wo wir Fortschritte machen, können wir besser erkennen, was funktioniert und wo noch Handlungsbedarf besteht.
+
+Ein grandioses Beispiel, wo Forschung und Zahlen helfen Erkenntnisse mit handlungsbedarf auf zu decken. Das ist weder blinder Optimismus oder lähmender Pessimismus: Wir müssen die Probleme verstehen, aber auch die Lösungen.
 
 > They [climate scientists] think there is still time to enusure a livable future for their children.
 
 ## Was ist eigentlich sinnvoll – für uns und die Gesellschaft?
 
-Zu verstehen, welche Probleme wir haben und was funktioniert, ist ein Teil der Frage. Genauso wichtig ist, wie wir als Gesellschaft unsere Ressourcen einsetzen: Welche Arbeit ist eigentlich sinnvoll? Was schafft gesellschaftlichen Mehrwert? Und führen die Regeln, nach denen unsere Wirtschaft funktioniert, tatsächlich zu guten Ergebnissen für alle?
+Zu verstehen, welche Probleme wir haben und was funktioniert, ist ein Teil der Frage. Genauso wichtig ist, wie wir als Gesellschaft unsere Ressourcen einsetzen: Welche Arbeit ist eigentlich sinnvoll? Was schafft gesellschaftlichen Mehrwert? Und führen die Regeln, nach denen unsere Wirtschaft funktioniert, zu guten Ergebnissen für alle?
 
 Das ist jetzt spannend: Graebers und Franks Thesen sind teilweise steil. Macht sie das zu Igeln? Warte: Wenn ich das lese, ist das neue Information, und ich passe mein Weltbild darauf an. Es ist ein Update, keine komplette Rekaliberiung.
 
